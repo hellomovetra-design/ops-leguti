@@ -23,6 +23,7 @@ const navGroups = [
       { href: "/master/couriers", label: "Master Kurir", icon: Boxes },
       { href: "shipment-group", label: "ALL CASE Shipment", icon: PackageSearch },
       { href: "/dashboard/ops-desk/courier-carry", label: "Bawaan Kurir", icon: Boxes },
+      { href: "/dashboard/ops-desk/kurir-perbantuan", label: "Frelance", icon: ClipboardList },
       { href: "/dashboard/ops-desk/problem-solving-daily", label: "Problem Solving Daily", icon: ClipboardList },
       { href: "/dashboard/ops-desk/employee-sanctions", label: "Sanksi & Coaching", icon: ClipboardList },
       { href: "/dashboard/ops-desk/requests", label: "Request Helpdesk", icon: Headphones },

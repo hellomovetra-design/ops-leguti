@@ -15,5 +15,5 @@ export default async function Page() {
     try { canRecordSanctions = !!db && sanctionRecorder(await linkedEmployee(db, session.email)); }
     catch { /* No privilege is assumed if employee lookup is unavailable. */ }
   }
-  return <MobileRequestApp initialCanRecordSanctions={canRecordSanctions}/>;
+  return <MobileRequestApp initialCanRecordSanctions={canRecordSanctions} canAccessAssistance={canRecordSanctions || ["admin", "spv"].includes(session.role)}/>;
 }
